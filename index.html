@@ -5,11 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>لوكسوفيا | Luxovia Qatar – تنظيف وضيافة ورعاية وصيانة</title>
 <meta name="description" content="لوكسوفيا للخدمات: تنظيف المنازل والفلل، ضيافة المجالس، رعاية الأطفال وكبار السن، وصيانة منزلية في قطر. احجز على واتساب +974 3326 6744.">
+<link rel="stylesheet" href="assets.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Luxovia for Services Cleaning and Hospitality W.L.L","alternateName":"لوكسوفيا","telephone":"+97433266744","email":"info@luxoviaqa.com","areaServed":"Qatar","address":{"@type":"PostalAddress","addressLocality":"Doha","addressCountry":"QA"}}</script>
 <style>
-:root{--bg:#fff;--soft:#f7f5f0;--line:#e8e2d4;--ink:#1d2a27;--muted:#5f6d68;--gold:#c9a24a;--gold2:#8a6a1f;--green:#0f3b32;--wa:#25d366}
+:root{--bg:#fffdf9;--soft:#f8f3ea;--line:#ece3d1;--ink:#1f2240;--muted:#6a6878;--gold:#cfa94f;--gold2:#9a7424;--green:#232a5c;--lav:#b9a6e6;--lav2:#f4effc;--wa:#25d366}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Cairo,Inter,system-ui,sans-serif;overflow-x:clip}
@@ -149,11 +150,49 @@ textarea.in{min-height:84px;resize:vertical}
 .bkItem{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px}
 .bkItem small{color:var(--muted)}
 .note{background:#fff8e6;border:1px solid #f1dfae;border-radius:12px;padding:10px 12px;font-size:13.5px;color:#6b5414;margin-top:10px}
+
+/* light Luxovia theme */
+body{background:var(--bg)}
+header{background:rgba(255,253,249,.92)}
+.logo{display:flex;align-items:center;gap:8px}
+.lmark{display:block;width:40px;height:34px;background-size:contain;background-repeat:no-repeat;background-position:center;filter:drop-shadow(0 1px 0 rgba(0,0,0,.08))}
+.hero{position:relative;background:
+  radial-gradient(900px 420px at 85% -10%,rgba(185,166,230,.28),transparent 60%),
+  radial-gradient(700px 380px at 0% 110%,rgba(207,169,79,.20),transparent 60%),
+  linear-gradient(180deg,#fdf9f1,#fffdf9)}
+.hero h1 em{background:linear-gradient(90deg,#9a7424,#cfa94f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kicker{background:var(--lav2);border-color:#e4daf7;color:#4b3d86}
+.heroSide{position:relative}
+.heroPic{aspect-ratio:1/0.97;border-radius:28px;background-size:cover;background-position:center top;box-shadow:0 30px 60px rgba(35,42,92,.16);border:6px solid #fff;outline:1px solid var(--line)}
+.heroSide .heroPanel{position:relative;margin:-70px 22px 0;background:rgba(255,255,255,.96);backdrop-filter:blur(6px)}
+@media(max-width:860px){.heroSide .heroPanel{margin:-50px 10px 0}}
+.btn-gold{background:linear-gradient(180deg,#dcb862,#c79c3f);color:#1b1405;box-shadow:0 6px 16px rgba(201,160,70,.35)}
+.tab.on{background:var(--green);border-color:var(--green)}
+.card{padding:0;overflow:hidden;border-color:#efe6d4;box-shadow:0 6px 22px rgba(35,42,92,.05)}
+.card>*:not(.cardPic){margin-inline:20px}
+.card>.cardBtns{margin-bottom:20px}
+.cardPic{position:relative;height:170px;background-size:cover;background-position:center 30%;border-bottom:3px solid var(--gold)}
+.cardPic .ic{position:absolute;inset-inline-start:14px;bottom:-24px;width:48px;height:48px;border-radius:14px;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.12);font-size:24px}
+.card h3{margin-top:18px}
+.tag{background:var(--lav2);color:#4b3d86}
+#services{background:linear-gradient(180deg,#fffdf9,#faf6ee)}
+.monthly{background:linear-gradient(120deg,#f4effc,#fbf6ea);border:1px solid #ebe1f6}
+#how{background:#fbf7ef!important}
+.step{background:#fff;border:1px solid var(--line)}
+.band{background:linear-gradient(135deg,#f4effc 0%,#fbf6ea 100%);color:var(--ink)}
+.band .sh p{color:var(--muted)}
+.why div{background:#fff;border:1px solid #ebe1f6;box-shadow:0 6px 18px rgba(35,42,92,.05)}
+.why h4{color:var(--gold2)}.why p{color:var(--muted)}
+footer{background:#1f2240;color:#d6d4e6}
+footer .legal{color:#a9a7c0}
+.chip.on{background:var(--green);border-color:var(--green)}
+.cardBtns .waMini{width:48px;padding:0}
+@media(max-width:520px){.logo{font-size:17px;letter-spacing:.06em}.logo small{display:none}.lmark{width:30px;height:28px}.bar{gap:8px}.lang,.acct{padding:6px 10px;font-size:13px}}
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
-  <a class="logo" href="#top">LUXOVIA<small data-t="brandSub">لوكسوفيا للخدمات</small></a>
+  <a class="logo" href="#top"><i class="lmark img-logo" aria-hidden="true"></i><span>LUXOVIA<small data-t="brandSub">لوكسوفيا للخدمات</small></span></a>
   <nav><a href="#services" data-t="navServices">الخدمات</a><a href="#how" data-t="navHow">طريقة الحجز</a><a href="#why" data-t="navWhy">ليش لوكسوفيا</a><a href="#faq" data-t="navFaq">الأسئلة</a></nav>
   <button class="lang" id="langBtn" type="button">English</button>
   <button class="acct" id="acctBtn" type="button">👤 <span id="acctTxt">تسجيل</span></button>
@@ -173,9 +212,12 @@ textarea.in{min-height:84px;resize:vertical}
     </div>
     <div class="trust"><span>✓ <b data-t="t1">أسعار ثابتة</b></span><span>✓ <b data-t="t2">فريق مدرّب</b></span><span>✓ <b data-t="t3">كل مناطق قطر</b></span><span>✓ <b data-t="t4">حجز خلال دقائق</b></span></div>
   </div>
-  <div class="heroPanel" aria-label="prices">
-    <h3 data-t="panelTitle">أسعارنا</h3>
-    <div id="panel"></div>
+  <div class="heroSide">
+    <div class="heroPic img-hero" role="img" aria-label="Luxovia"></div>
+    <div class="heroPanel" aria-label="prices">
+      <h3 data-t="panelTitle">أسعارنا</h3>
+      <div id="panel"></div>
+    </div>
   </div>
 </div></div>
 
@@ -298,6 +340,7 @@ let lang = 'ar', cat = 'all';
 try { const q = new URLSearchParams(location.search).get('lang'); if (q === 'en') lang = 'en'; else { const s = localStorage.getItem('lx_lang'); if (s === 'en') lang = 'en'; } } catch (e) {}
 const wa = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function picOf(s) { return s.cat === 'cleaning' ? 'cleaning' : s.cat === 'hosp' ? 'hosp' : s.cat === 'maint' ? 'maint' : (s.ic === '👶' ? 'child' : 'elderly'); }
 function render() {
   const t = T[lang];
   document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -313,7 +356,7 @@ function render() {
     const d = s[lang];
     const price = s.visit ? `<b>${s.visit}</b><small>${esc(t.visit)}</small><small style="flex-basis:100%">${esc(t.visitNote)}</small>`
                           : `<b>${s.p4}</b><small>${esc(t.per4)}</small><small style="flex-basis:100%">${esc(t.perH.replace('{h}', s.ph))}</small>`;
-    return `<article class="card"><div class="ic">${s.ic}</div><h3>${esc(d[0])}</h3><p>${esc(d[1])}</p><ul>${d[2].map(x => `<li>${esc(x)}</li>`).join('')}</ul><div class="price">${price}</div><div class="cardBtns"><button class="btn btn-gold" type="button" data-book="${S.indexOf(s)}">${esc(t.book)}</button><a class="btn btn-wa waMini" aria-label="WhatsApp" target="_blank" rel="noopener" href="${wa(t.msgS.replace('{s}', d[0]))}">💬</a></div></article>`;
+    return `<article class="card"><div class="cardPic img-${picOf(s)}"><span class="ic">${s.ic}</span></div><h3>${esc(d[0])}</h3><p>${esc(d[1])}</p><ul>${d[2].map(x => `<li>${esc(x)}</li>`).join('')}</ul><div class="price">${price}</div><div class="cardBtns"><button class="btn btn-gold" type="button" data-book="${S.indexOf(s)}">${esc(t.book)}</button><a class="btn btn-wa waMini" aria-label="WhatsApp" target="_blank" rel="noopener" href="${wa(t.msgS.replace('{s}', d[0]))}">💬</a></div></article>`;
   }).join('');
   document.getElementById('areas').innerHTML = AREAS[lang].map(a => `<span>📍 ${esc(a)}</span>`).join('');
   document.getElementById('faqList').innerHTML = FAQ[lang].map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
